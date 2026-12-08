@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#000000">
+<title>AlipovART Logo</title>
+<style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    html,body{min-height:100%}
+    body{
+        min-height:100vh;
+        min-height:100dvh;
+        display:grid;
+        place-items:center;
+        overflow:hidden;
+        background:#000;
+    }
+    .logo-stage{
+        width:min(88vw,980px);
+        display:grid;
+        place-items:center;
+        padding:8vh 24px;
+    }
+    .logo{
+        display:block;
+        width:100%;
+        height:auto;
+        filter:drop-shadow(0 0 14px rgba(125,92,255,.4)) saturate(1.15);
+        animation:logoHue 7s linear infinite;
+    }
+    @keyframes logoHue{
+        0%  {filter:drop-shadow(0 0 14px rgba(35,227,255,.45)) saturate(1.15) hue-rotate(0deg)}
+        25% {filter:drop-shadow(0 0 16px rgba(125,92,255,.45)) saturate(1.2) hue-rotate(90deg)}
+        50% {filter:drop-shadow(0 0 14px rgba(255,73,210,.45)) saturate(1.15) hue-rotate(180deg)}
+        75% {filter:drop-shadow(0 0 16px rgba(255,138,61,.45)) saturate(1.2) hue-rotate(270deg)}
+        100%{filter:drop-shadow(0 0 14px rgba(35,227,255,.45)) saturate(1.15) hue-rotate(360deg)}
+    }
+</style>
+</head>
+<body>
+    <main class="logo-stage" aria-label="AlipovART">
+        <img class="logo" src="assets/img/logo-preview-drive.webp" alt="AlipovART">
+    </main>
+</body>
+</html>
